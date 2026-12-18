@@ -1,0 +1,44 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <TextView
+        android:id="@+id/tituloLugares"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Mis lugares"
+        android:textSize="24sp" />
+
+    <EditText
+        android:id="@+id/buscarLugar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Buscar nombre o categoría"
+        android:singleLine="true" />
+
+    <CheckBox
+        android:id="@+id/soloFavoritos"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Solo favoritos" />
+
+    <TextView
+        android:id="@+id/estadoLugares"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <Button
+        android:id="@+id/verTodosMapa"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ver todos en mapa" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/listaLugares"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+</LinearLayout>
