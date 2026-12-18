@@ -1,5 +1,6 @@
 plugins {
     alias(libs.plugins.android.application)
+    alias(libs.plugins.ksp)
 }
 
 android {
@@ -36,6 +37,7 @@ dependencies {
     implementation("androidx.room:room-runtime:2.8.4")
     implementation("androidx.room:room-ktx:2.8.4")
     // TODO: configurar KSP y room-compiler durante la sesión.
+    ksp("androidx.room:room-compiler:2.8.4")
 
     implementation(libs.androidx.activity.ktx)
     implementation(libs.androidx.appcompat)
